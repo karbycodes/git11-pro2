@@ -5,6 +5,7 @@ public class Main {
         System.out.println("Hello Coding Factory!");
         System.out.println("Welcome to Java programming.");
         System.out.println("Join us and learn Java programming.");
+        System.out.println("I am the best programmer");
     }
 
     public static int sub(int a, int b) {
